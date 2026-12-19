@@ -49,7 +49,7 @@ async def _get_redis() -> redis.Redis:
     """延迟获取 Redis 连接（复用同一个连接池）."""
     global _redis
     if _redis is None:
-        _redis = redis.from_url(REDIS_URL, decode_responses=True)
+        _redis = redis.from_url(REDIS_URL, decode_responses=True, socket_timeout=None)
     return _redis
 
 

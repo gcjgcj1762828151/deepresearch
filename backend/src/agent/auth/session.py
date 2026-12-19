@@ -28,7 +28,7 @@ async def _get_session_redis() -> redis.Redis:
     """获取会话 Redis 连接（与 task_queue 共享同一 Redis）."""
     global _redis
     if _redis is None:
-        _redis = redis.from_url(REDIS_URL, decode_responses=True)
+        _redis = redis.from_url(REDIS_URL, decode_responses=True, socket_timeout=None)
     return _redis
 
 

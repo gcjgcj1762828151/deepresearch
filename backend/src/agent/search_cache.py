@@ -62,7 +62,7 @@ def _get_redis() -> redis.Redis | None:
     if _redis_client is not None:
         return _redis_client
     try:
-        _redis_client = redis.from_url(REDIS_URL, decode_responses=True)
+        _redis_client = redis.from_url(REDIS_URL, decode_responses=True, socket_timeout=None)
         _redis_client.ping()
         _redis_available = True
         logger.info("[Cache] Redis 连接成功，缓存跨实例共享")
