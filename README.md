@@ -81,6 +81,13 @@
 - Node.js 18+
 - 一个 OpenAI 兼容的大模型 API Key（如阿里云百炼）
 
+### 0. 获取代码
+
+```bash
+git clone https://github.com/gcjgcj1762828151/deepresearch.git
+cd deepresearch
+```
+
 ### 1. 启动基础设施
 
 ```bash
@@ -140,7 +147,7 @@ npm run dev                          # 访问 http://localhost:5173/app/
 ## 目录结构
 
 ```
-deepresearch-showcase/
+deepresearch/
 ├── backend/
 │   ├── src/agent/
 │   │   ├── app.py              # FastAPI 入口（SSE、任务提交、认证中间件）
