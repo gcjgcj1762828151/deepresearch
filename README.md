@@ -173,7 +173,8 @@ deepresearch/
 
 ```bash
 cd backend
-pytest                                   # 300 个用例：单元 / 集成 / 异步
+pip install -e ".[dev]"                  # 安装 pytest 等开发依赖
+pytest                                   # 300 个用例：单元 / 集成 / 异步（296 passed, 4 skipped）
 python -m eval.run_eval --mode all --judge-model <model-id> --output results.json
 ```
 
